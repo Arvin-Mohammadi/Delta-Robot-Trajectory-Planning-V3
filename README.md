@@ -1288,8 +1288,3 @@ path_planner.plot3d(results[1], 'point to point S-curve')
 3. [Trajectory Planning for Automatic Machines and Robots - Luigi Biagiotti](https://link.springer.com/book/10.1007/978-3-540-85629-0)
 4. [Fundamentals of Robotic Mechanical Systems: Theory, Methods, and Algorithms - Jorge Angeles](https://link.springer.com/book/10.1007/978-3-319-01851-5)
 
-<a name="section-endnote"></a>
-## Ending Note
-
-Ok real talk here. I think github projects are millions of times more valuable than research papers because they can provide real insight and tend to lean on explaining how things work instead of trying to convince you why the project is really important. But I need to work on publishing papers in order to make my projects more official and professional. But just know that sharing this information in the raw format and purely practical way like this with the people around the world who might need it, is what makes me even excited about doing this. that's what keeps me going. so thanks for taking interest in the previous projects I did on Delta robot trajectory planning. This'll probably be the final version also follow me on instagram if you're into gaming 🖥️🎮🤖  
-
